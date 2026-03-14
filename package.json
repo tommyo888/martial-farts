@@ -1,0 +1,21 @@
+{
+  "name": "martial-farts",
+  "version": "0.1.0",
+  "description": "MartialFarts — a 2D mobile fighting game with fart-powered ultimates",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1",
+    "vite-plugin-pwa": "^1.2.0"
+  }
+}

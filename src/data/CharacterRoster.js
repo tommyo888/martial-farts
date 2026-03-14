@@ -1,0 +1,98 @@
+// ── CHARACTER ROSTER ──
+// Central config for all playable characters.
+// Stats, fart types, colors, and metadata live here.
+
+export const CHARACTER_ROSTER = {
+  boomba: {
+    name: 'BOOMBA',
+    tagline: 'Slow but devastating.',
+    description: 'The big guy. Full-screen shockwave ultimate. Screen cracks. Birds fall.',
+    size: [72, 88],
+    speed: 160,
+    jump: -420,
+    punchDamage: 8,
+    kickDamage: 12,
+    ultimateDamage: 40,
+    ultimateRange: 400,
+    fartType: 'explosive',
+    fartIntensity: 4,
+    fartCloudColor: '#FF8800',
+    ultimateName: 'BOOMBA BLAST!',
+    portraitColors: { skin: '#D4A574', hair: '#E8C840', outfit: '#c0392b' },
+  },
+
+  grandma: {
+    name: 'GRANDMA',
+    tagline: 'Silent but deadly.',
+    description: 'Tiny old woman, deceptively fast. Invisible fart with delayed damage.',
+    size: [40, 54],
+    speed: 200,
+    jump: -380,
+    punchDamage: 6,
+    kickDamage: 10,
+    ultimateDamage: 35,
+    ultimateRange: 350,
+    fartType: 'silent',
+    fartIntensity: 4,
+    fartCloudColor: '#9944CC',
+    ultimateName: 'SILENT BUT DEADLY!',
+    portraitColors: { skin: '#F0D0B0', hair: '#CCCCCC', outfit: '#8844AA' },
+  },
+
+  gymbro: {
+    name: 'GYM BRO',
+    tagline: 'Protein-powered.',
+    description: 'Protein-obsessed. Toxic green cloud from supplement overconsumption.',
+    size: [66, 86],
+    speed: 130,
+    jump: -350,
+    punchDamage: 10,
+    kickDamage: 15,
+    ultimateDamage: 45,
+    ultimateRange: 350,
+    fartType: 'toxic',
+    fartIntensity: 5,
+    fartCloudColor: '#44CC00',
+    ultimateName: 'PROTEIN BLAST!',
+    portraitColors: { skin: '#C68642', hair: '#F0D58C', outfit: '#ffffff' },
+  },
+
+  queen: {
+    name: 'THE QUEEN',
+    tagline: 'Royally devastating.',
+    description: 'Prim royalty, mortified every time. Catastrophically powerful.',
+    size: [50, 70],
+    speed: 155,
+    jump: -400,
+    punchDamage: 7,
+    kickDamage: 11,
+    ultimateDamage: 50,
+    ultimateRange: 450,
+    fartType: 'explosive',
+    fartIntensity: 5,
+    fartCloudColor: '#FF44AA',
+    ultimateName: 'ROYAL DECREE!',
+    portraitColors: { skin: '#FDDCC8', hair: '#5C3317', outfit: '#7B2D8E' },
+  },
+
+  fairy: {
+    name: 'FART FAIRY',
+    tagline: 'Magical & airborne.',
+    description: 'Shoots fart from a magic wand. Can fly higher than any other character.',
+    size: [38, 52],
+    speed: 190,
+    jump: -520,
+    punchDamage: 5,
+    kickDamage: 8,
+    ultimateDamage: 30,
+    ultimateRange: 300,
+    fartType: 'sparkle',
+    fartIntensity: 4,
+    fartCloudColor: '#FF88FF',
+    ultimateName: 'FAIRY DUST BLAST!',
+    portraitColors: { skin: '#FFE0D0', hair: '#FFD700', outfit: '#FF69B4' },
+  },
+};
+
+// Order for display in character select
+export const ROSTER_ORDER = ['boomba', 'grandma', 'gymbro', 'queen', 'fairy'];
